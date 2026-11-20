@@ -40,7 +40,7 @@ I'm an AI Engineer and Computer Science graduate of the Faculty of Computer and 
 
 - **AI Committee Member, Robotech ASU** (2025–2026): trained in ML, DL, and image processing, won the internal committee competition, served as an AI interviewer, and represented the community at AZEX 26.
 - **LangChain Essentials (Python)** (2026): completed the course and certificate, then built the Job Application Agent to apply it.
-- **Technical Trainee, PETROBEL** (Jul–Aug 2025): gain some knowledge about Database and SQL.
+- **Technical Trainee, PETROBEL** (Jul–Aug 2025): Gained foundational knowledge of databases and SQL.
 - **Summer Trainee, ApplAI** (2024): Python, Data Analysis, Data Engineering, ML fundamentals.
 
 
