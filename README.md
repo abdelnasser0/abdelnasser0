@@ -40,9 +40,11 @@ I'm an AI Engineer and a 2026 graduate of the Faculty of Computer and Informatio
 
 ##  Courses
 
-- **Deep Learning Diploma** (in progress): Learned Deep Learning basics, neural networks, CNNs (ImageNet, AlexNet, Resnet & Inception), RNNs (Vanila, LSTM & GRU), Variational Auto Encoder, Transformers, 2d Vision problems and Recommender Systems.
-- **Hugging Face LLM Course** (in progress): Learned Hugging Face Hub, Datasets, Models, how to Fine Tune LLMs.
+- **Deep Learning Diploma**, CSkilled (in progress): Learned Deep Learning basics, neural networks, CNNs (ImageNet, AlexNet, Resnet & Inception), RNNs (Vanila, LSTM & GRU), Variational Auto Encoder, Transformers, 2d Vision problems and Recommender Systems.
+- **Hugging Face LLM Course**, Hugging Face (in progress): Learned Hugging Face Hub, Datasets, Models, how to Fine Tune LLMs.
 - **LangChain Essentials (Python)**, LangChain Academy (2026): completed the course and certificate, then built the Job Application Agent to apply it.
+- **FastAPI Course**, CX Learn by CadetX (in progress): building REST APIs with FastAPI, covering path and query parameters, Pydantic request validation, response models and error handling, and a full CRUD API.
+- **Free Hugging Face Transformers Course for Generative Tasks**, Simplilearn (2026): Get a knowledge about Hugging Face Transformers and Generative tasks.
 - **CS50's Introduction to Programming with Python**, Harvard (2026): completed the course and certificate, Learned Unit Testing, OOP, Python Fundamentals, solved +40 problem-solving tasks and final project.
 - **English II (401)**, The American University in Cairo: badge of completion.
 
