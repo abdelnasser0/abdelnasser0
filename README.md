@@ -5,7 +5,7 @@
 
 ---
 
-## 💫 About Me
+##  About Me
 
 I'm an AI Engineer and a 2026 graduate of the Faculty of Computer and Information Sciences, Ain Shams University.<br>I build AI-powered systems across LLM agents, computer vision, NLP, and AI-IoT.
 
@@ -17,7 +17,7 @@ I'm an AI Engineer and a 2026 graduate of the Faculty of Computer and Informatio
 -  Top-10 in a faculty-wide Kaggle competition (sentiment analysis).
 -  Languages: Arabic (native), English (fluent)
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -30,7 +30,7 @@ I'm an AI Engineer and a 2026 graduate of the Faculty of Computer and Informatio
 | **Movie Review Sentiment Analysis** | MLP-based sentiment classifier; Top-10 in a faculty Kaggle competition | Python, TensorFlow, NLP |
 | **Email Spam Checker** | Spam classification with a real-time prediction pipeline | Python, scikit-learn, NLP |
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
@@ -38,14 +38,15 @@ I'm an AI Engineer and a 2026 graduate of the Faculty of Computer and Informatio
 
 **Core CS:** Data Structures · Algorithms · OOP · Software Engineering · Data Mining · Databases
 
-## 🎓 Courses
+##  Courses
 
-- **Hugging Face LLM Course** (in progress)
+- **Deep Learning Diploma** (in progress): Learned Deep Learning basics, neural networks, CNNs (ImageNet, AlexNet, Resnet & Inception), RNNs (Vanila, LSTM & GRU), Variational Auto Encoder, Transformers, 2d Vision problems and Recommender Systems.
+- **Hugging Face LLM Course** (in progress): Learned Hugging Face Hub, Datasets, Models, how to Fine Tune LLMs.
 - **LangChain Essentials (Python)**, LangChain Academy (2026): completed the course and certificate, then built the Job Application Agent to apply it.
-- **CS50's Introduction to Programming with Python**, Harvard (2026)
-- **English II (401)**, The American University in Cairo: badge
+- **CS50's Introduction to Programming with Python**, Harvard (2026): completed the course and certificate, Learned Unit Testing, OOP, Python Fundamentals, solved +40 problem-solving tasks and final project.
+- **English II (401)**, The American University in Cairo: badge of completion.
 
-## 🤝 Community & Training
+##  Community & Training
 
 - **AI Committee Member, Robotech ASU** (2025–2026): trained in ML, DL, and image processing, won the internal committee competition, served as an AI interviewer, and represented the community at AZEX 26.
 - **Technical Trainee, PETROBEL** (Jul–Aug 2025): gained foundational knowledge of databases and SQL.
