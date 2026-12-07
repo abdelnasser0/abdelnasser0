@@ -1,3 +1,7 @@
+<h1 align="center">Mohamed Abdelnasser Mohamed</h1>
+<h3 align="center">AI Engineer | LLM Agents · Computer Vision · Deep Learning</h3>
+<p align="center">Cairo, Egypt</p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamed-abdelnasser-431b90350/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:mohammed.abdelnasser84@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -40,13 +44,13 @@ I'm an AI Engineer and a 2026 graduate of the Faculty of Computer and Informatio
 
 ##  Courses
 
-- **Deep Learning Diploma**, CSkilled (in progress): Learned Deep Learning basics, neural networks, CNNs (ImageNet, AlexNet, Resnet & Inception), RNNs (Vanila, LSTM & GRU), Variational Auto Encoder, Transformers, 2d Vision problems and Recommender Systems.
-- **Hugging Face LLM Course**, Hugging Face (in progress): Learned Hugging Face Hub, Datasets, Models, how to Fine Tune LLMs.
-- **LangChain Essentials (Python)**, LangChain Academy (2026): completed the course and certificate, then built the Job Application Agent to apply it.
-- **FastAPI Course**, CX Learn by CadetX (in progress): building REST APIs with FastAPI, covering path and query parameters, Pydantic request validation, response models and error handling, and a full CRUD API.
-- **Free Hugging Face Transformers Course for Generative Tasks**, Simplilearn (2026): Get a knowledge about Hugging Face Transformers and Generative tasks.
-- **CS50's Introduction to Programming with Python**, Harvard (2026): completed the course and certificate, Learned Unit Testing, OOP, Python Fundamentals, solved +40 problem-solving tasks and final project.
-- **English II (401)**, The American University in Cairo: badge of completion.
+## 🎓 Courses
+
+- **Deep Learning Diploma**, CSkilled (in progress): neural networks, CNNs (AlexNet, ResNet, Inception), RNNs (LSTM, GRU), Variational Autoencoders, Transformers, 2D vision, and recommender systems.
+- **Hugging Face LLM Course**, Hugging Face (in progress): the Hub, Datasets, Models, and fine-tuning LLMs.
+- **LangChain Essentials (Python)**, LangChain Academy (2026): completed with certificate, then built the Job Application Agent to apply it.
+- **FastAPI Course**, CX Learn by CadetX (in progress): REST APIs, Pydantic validation, error handling, and CRUD.
+- **CS50's Introduction to Programming with Python**, Harvard (2026): completed with certificate; unit testing, OOP, 40+ problem-solving tasks, and a final project.
 
 ##  Community & Training
 
