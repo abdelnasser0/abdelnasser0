@@ -44,8 +44,6 @@ I'm an AI Engineer and a 2026 graduate of the Faculty of Computer and Informatio
 
 ##  Courses
 
-## 🎓 Courses
-
 - **Deep Learning Diploma**, CSkilled (in progress): neural networks, CNNs (AlexNet, ResNet, Inception), RNNs (LSTM, GRU), Variational Autoencoders, Transformers, 2D vision, and recommender systems.
 - **Hugging Face LLM Course**, Hugging Face (in progress): the Hub, Datasets, Models, and fine-tuning LLMs.
 - **LangChain Essentials (Python)**, LangChain Academy (2026): completed with certificate, then built the Job Application Agent to apply it.
