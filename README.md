@@ -40,14 +40,16 @@ I'm an AI Engineer and a 2026 graduate of the Faculty of Computer and Informatio
 
 **AI / ML:** ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![Unity](https://img.shields.io/badge/Unity_ML--Agents-000000?logo=unity&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black) LangGraph · YOLO · Reinforcement Learning · NLP
 
+**Backend & MLOps:** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) Pydantic · SQLModel · Pytest · REST APIs · OAuth2 / JWT
+
 **Core CS:** Data Structures · Algorithms · OOP · Software Engineering · Data Mining · Databases
 
 ##  Courses
 
 - **Deep Learning Diploma**, CSkilled (in progress): neural networks, CNNs (AlexNet, ResNet, Inception), RNNs (LSTM, GRU), Variational Autoencoders, Transformers, 2D vision, and recommender systems.
 - **Hugging Face LLM Course**, Hugging Face (in progress): the Hub, Datasets, Models, and fine-tuning LLMs.
+- **FastAPI Course**, CX Learn by CadetX (2026): completed with certificate; 10 interactive modules covering async REST APIs, Pydantic validation, CRUD lifecycles, dependency injection, SQLModel (SQLite/PostgreSQL), OAuth2/JWT authentication, Pytest testing, and Dockerized ML model serving (scikit-learn/ONNX).
 - **LangChain Essentials (Python)**, LangChain Academy (2026): completed with certificate, then built the Job Application Agent to apply it.
-- **FastAPI Course**, CX Learn by CadetX (in progress): REST APIs, Pydantic validation, error handling, and CRUD.
 - **CS50's Introduction to Programming with Python**, Harvard (2026): completed with certificate; unit testing, OOP, 40+ problem-solving tasks, and a final project.
 
 ##  Community & Training
