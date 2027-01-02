@@ -1,6 +1,6 @@
 <h1 align="center">Mohamed Abdelnasser Mohamed</h1>
 <h3 align="center">AI Engineer</h3>
-<h1 align="center">LLM Agents · Computer Vision · NLP · Full-Stack AI</h1>
+<p align="center">LLM Agents · Computer Vision · NLP · Full-Stack AI</p>
 <p align="center">Cairo, Egypt</p>
 
 <p align="center">
